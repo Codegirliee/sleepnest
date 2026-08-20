@@ -1,0 +1,1 @@
+function calc(){let [bh,bm]=bed.value.split(':').map(Number),[wh,wm]=wake.value.split(':').map(Number);let a=bh*60+bm,b=wh*60+wm;if(b<=a)b+=1440;let m=b-a;out.textContent=`🌙 You would sleep about ${Math.floor(m/60)}h ${m%60}m.`}calc();
